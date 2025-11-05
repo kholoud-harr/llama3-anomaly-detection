@@ -1,0 +1,38 @@
+# created by virtualenv automatically
+*# --- Python / PyCharm / Jupyter ignore file ---
+
+# Virtual environment
+.venv/
+venv/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs and datasets
+*.log
+*.csv
+*.json
+data/*
+!data/README.md
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+models/*
+!models/README.md
+
+# Streamlit or dashboard artifacts
+dashboard/__pycache__/
+dashboard/*.pyc
+
+# IDE configs
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
